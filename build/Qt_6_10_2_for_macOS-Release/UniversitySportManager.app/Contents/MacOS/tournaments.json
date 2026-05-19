@@ -1,0 +1,30 @@
+[
+    {
+        "capacity": 5,
+        "date": "01.01.2027",
+        "name": "5th Tournament",
+        "participants": [
+            {
+                "email": "eceaydin@gmail.com",
+                "name": "Ece",
+                "studentNumber": "92068",
+                "surname": "Aydin"
+            },
+            {
+                "email": "james@gmail.com",
+                "name": "James",
+                "studentNumber": "1",
+                "surname": "Yan"
+            }
+        ],
+        "sport": "Basketball"
+    },
+    {
+        "capacity": 6,
+        "date": "12.01.2027",
+        "name": "Basketball Tournament",
+        "participants": [
+        ],
+        "sport": "Basketball"
+    }
+]
